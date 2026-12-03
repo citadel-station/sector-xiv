@@ -4,18 +4,16 @@
   Nanotrasen employs a variety of sapient species.
 
   <Box>
-  <GuideEntityEmbed Entity="AppearanceArachnid" Caption="Vasilissan"/>
-  <GuideEntityEmbed Entity="AppearanceDiona" Caption="Diona"/>
-  <GuideEntityEmbed Entity="AppearanceDwarf" Caption="Human (Grav-Adapted)"/>
-  <GuideEntityEmbed Entity="AppearanceHuman" Caption="Human"/>
+    <GuideEntityEmbed Entity="AppearanceArachnid" Caption="Vasilissan"/>
+    <GuideEntityEmbed Entity="AppearanceDiona" Caption="Diona"/>
+    <GuideEntityEmbed Entity="AppearanceDwarf" Caption="Human (Grav-Adapted)"/>
+    <GuideEntityEmbed Entity="AppearanceHuman" Caption="Human"/>
+    <GuideEntityEmbed Entity="AppearanceMoth" Caption="Dnin-Nepid"/>
   </Box>
   <Box>
-  <GuideEntityEmbed Entity="AppearanceMoth" Caption="Dnin-Nepid"/>
-  <GuideEntityEmbed Entity="AppearanceReptilian" Caption="Unathi"/>
-  <GuideEntityEmbed Entity="AppearanceSlimePerson" Caption="Promethean"/>
-  <GuideEntityEmbed Entity="AppearanceVox" Caption="Vox"/>
-  </Box>
-  <Box>
+    <GuideEntityEmbed Entity="AppearanceReptilian" Caption="Unathi"/>
+    <GuideEntityEmbed Entity="AppearanceSlimePerson" Caption="Promethean"/>
+    <GuideEntityEmbed Entity="AppearanceVox" Caption="Vox"/>
     <GuideEntityEmbed Entity="AppearanceVulpkanin" Caption="Vulpkanin"/>
   </Box>
 
