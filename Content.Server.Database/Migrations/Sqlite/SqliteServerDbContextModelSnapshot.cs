@@ -966,6 +966,10 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("TEXT")
                         .HasColumnName("first_seen_time");
 
+                    b.Property<bool>("HasPassedAgeGate")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("has_passed_age_gate");
+
                     b.Property<DateTime?>("LastReadRules")
                         .HasColumnType("TEXT")
                         .HasColumnName("last_read_rules");
