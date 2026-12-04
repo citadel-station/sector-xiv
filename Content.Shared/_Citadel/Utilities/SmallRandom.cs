@@ -319,6 +319,25 @@ public struct SmallRandom : IRobustRandom
 
     /// <inheritdoc/>
     [PublicAPI]
+    public long NextLong()
+    {
+        return NextInt64();
+    }
+     /// <inheritdoc/>
+    [PublicAPI]
+    public long NextLong(long maxValue)
+    {
+        return NextInt64(maxValue);
+    }
+     /// <inheritdoc/>
+    [PublicAPI]
+    public long NextLong(long minValue, long maxValue)
+    {
+        return NextInt64(minValue, maxValue);
+    }
+
+    /// <inheritdoc/>
+    [PublicAPI]
     public double NextDouble()
     {
         return (NextUInt64() >> 11) * (1.0 / (1ul << 53));
